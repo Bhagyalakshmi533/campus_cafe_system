@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cafeteria Menu</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h2>Menu</h2>
+
+    <div class="menu-item" data-price="40">
+      <img src="images/veg sanwidz.jpeg" alt="Veg Sandwich" class="item-img" />
+      <span class="item-name">Veg Sandwich</span>
+      <span class="item-price">₹40</span>
+      <div class="counter-controls">
+        <button class="plus">+</button>
+        <span class="item-count">0</span>
+        <button class="minus">-</button>
+      </div>
+    </div>
+
+    <div class="menu-item" data-price="25">
+      <img src="images/coffee.jpeg" alt="Coffee" class="item-img" />
+      <span class="item-name">Coffee</span>
+      <span class="item-price">₹25</span>
+      <div class="counter-controls">
+        <button class="plus">+</button>
+        <span class="item-count">0</span>
+        <button class="minus">-</button>
+      </div>
+    </div>
+
+    <div class="menu-item" data-price="15">
+      <img src="images/chips.jpeg" alt="Chips" class="item-img" />
+      <span class="item-name">Chips</span>
+      <span class="item-price">₹15</span>
+      <div class="counter-controls">
+        <button class="plus">+</button>
+        <span class="item-count">0</span>
+        <button class="minus">-</button>
+      </div>
+    </div>
+
+    <div class="menu-item" data-price="30">
+      <img src="images/cool drink.jpeg" alt="Cool Drink" class="item-img" />
+      <span class="item-name">Cool Drink</span>
+      <span class="item-price">₹30</span>
+      <div class="counter-controls">
+        <button class="plus">+</button>
+        <span class="item-count">0</span>
+        <button class="minus">-</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="cart-section">
+    <h2>Your Cart</h2>
+    <div id="cart-details"></div>
+   <p id="total-display">Total: ₹0</p>
+
+    <button class="place-order">Place Order</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
